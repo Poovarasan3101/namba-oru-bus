@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Namba Oru Bus logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b201b"/>
+      <stop offset="55%" stop-color="#0f2922"/>
+      <stop offset="100%" stop-color="#185042"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="windshield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#133a30"/>
+      <stop offset="100%" stop-color="#0b201b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brand rounded badge -->
+  <rect width="256" height="256" rx="56" fill="url(#bg)"/>
+  <rect x="6" y="6" width="244" height="244" rx="50" fill="none" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2"/>
+
+  <!-- Subtle flowing route arcs -->
+  <path d="M 32 198 C 82 222, 174 222, 224 198" fill="none" stroke="#6ee7b7" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 10"/>
+  <path d="M 46 212 C 94 234, 162 234, 210 212" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="46" cy="212" r="7" fill="#f97316" stroke="#0f2922" stroke-width="3"/>
+  <circle cx="210" cy="212" r="7" fill="#fde68a" stroke="#0f2922" stroke-width="3"/>
+
+  <!-- Side mirrors -->
+  <rect x="46" y="88" width="14" height="32" rx="7" fill="#f4f5f0"/>
+  <rect x="196" y="88" width="14" height="32" rx="7" fill="#f4f5f0"/>
+
+  <!-- Wheels -->
+  <rect x="74" y="168" width="24" height="26" rx="8" fill="#071612"/>
+  <rect x="158" y="168" width="24" height="26" rx="8" fill="#071612"/>
+
+  <!-- Main bus body -->
+  <rect x="62" y="42" width="132" height="136" rx="28" fill="#f4f5f0"/>
+
+  <!-- Destination LED route bar -->
+  <rect x="92" y="54" width="72" height="14" rx="7" fill="url(#accent)"/>
+
+  <!-- Wide windshield -->
+  <rect x="76" y="76" width="104" height="54" rx="14" fill="url(#windshield)"/>
+  <!-- Subtle glass sheen -->
+  <path d="M 94 76 L 116 76 L 94 130 L 76 130 Z" fill="#ffffff" fill-opacity="0.09"/>
+
+  <!-- Transit belt stripe -->
+  <rect x="62" y="138" width="132" height="9" fill="#185042"/>
+  <rect x="62" y="147" width="132" height="5" fill="#f97316"/>
+
+  <!-- Headlights -->
+  <circle cx="88" cy="164" r="8.5" fill="#fde68a" stroke="#0f2922" stroke-width="2"/>
+  <circle cx="168" cy="164" r="8.5" fill="#fde68a" stroke="#0f2922" stroke-width="2"/>
+
+  <!-- Center grill lines -->
+  <rect x="110" y="159" width="36" height="4" rx="2" fill="#0f2922" fill-opacity="0.28"/>
+  <rect x="114" y="166" width="28" height="4" rx="2" fill="#0f2922" fill-opacity="0.2"/>
+</svg>

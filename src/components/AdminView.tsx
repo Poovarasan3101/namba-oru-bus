@@ -4,7 +4,6 @@ import {
   Bus,
   Database,
   Edit3,
-  Lock,
   LogOut,
   Plus,
   Route,
@@ -183,9 +182,11 @@ export function AdminView({ routes, trips, lang, t, onDataChanged }: AdminViewPr
           className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm"
         >
           <div className="mb-5 flex flex-col items-center text-center">
-            <div className="mb-3 flex h-12 w-12 items-center justify-center rounded-2xl bg-transit-900 text-white shadow-sm">
-              <Lock className="h-5 w-5" />
-            </div>
+            <img
+              src="/logo.svg"
+              alt={t.appName}
+              className="mb-3 h-14 w-14 rounded-2xl shadow-md ring-1 ring-slate-200"
+            />
             <h1 className="text-xl font-extrabold text-slate-900">{t.adminTitle}</h1>
             <p className="mt-1 text-xs text-slate-500">{t.adminSubtitle}</p>
           </div>

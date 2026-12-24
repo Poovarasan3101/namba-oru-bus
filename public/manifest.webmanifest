@@ -1,0 +1,17 @@
+{
+  "name": "Namba Oru Bus — Salem Bus Timings",
+  "short_name": "Namba Oru Bus",
+  "description": "Mobile-friendly public bus timings for Salem, Tamil Nadu.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f5f0",
+  "theme_color": "#0f2922",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

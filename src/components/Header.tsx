@@ -1,4 +1,4 @@
-import { Bus, ShieldCheck, ArrowLeft, Clock } from 'lucide-react';
+import { ShieldCheck, ArrowLeft, Clock } from 'lucide-react';
 import type { Language } from '../types';
 import type { Translations } from '../lib/i18n';
 
@@ -27,9 +27,11 @@ export function Header({
           onClick={() => onSwitchView('public')}
           className="flex items-center gap-2.5 text-left focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500 rounded-lg"
         >
-          <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-500 text-white shadow-sm">
-            <Bus className="h-5 w-5" />
-          </div>
+          <img
+            src="/logo.svg"
+            alt={t.appName}
+            className="h-10 w-10 shrink-0 rounded-xl shadow-sm ring-1 ring-white/15"
+          />
           <div className="leading-tight">
             <div className={`text-base font-extrabold tracking-tight sm:text-lg ${lang === 'ta' ? 'tamil-text' : ''}`}>
               {t.appName}
