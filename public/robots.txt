@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://namba-oru-bus.vercel.app/sitemap.xml

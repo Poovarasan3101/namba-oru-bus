@@ -1,26 +1,139 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#0f2922" />
-    <meta name="description" content="Find estimated public bus timings in Salem, Tamil Nadu — next bus first, directional search, Tamil & English." />
+
+    <!-- Primary SEO Metadata -->
+    <title>Namba Oru Bus — Salem Bus Timings | நம்ம ஊரு பஸ்</title>
+    <meta
+      name="description"
+      content="Find estimated public bus timings in Salem, Tamil Nadu (Attur, Thalaivasal, Govindampalayam, Aragalur, Sitheri &amp; TNSTC/private routes). Next bus first in 12-hour IST with Tamil &amp; English support."
+    />
+    <meta
+      name="keywords"
+      content="Salem bus timings, Namba Oru Bus, நம்ம ஊரு பஸ், Salem to Attur bus timings, Attur bus timing, Thalaivasal bus timings, Govindampalayam bus timing, Aragalur bus timing, TNSTC Salem timetable, Tamil Nadu bus timings"
+    />
+    <meta name="author" content="Namba Oru Bus" />
+    <meta name="robots" content="index, follow" />
+    <meta name="geo.region" content="IN-TN" />
+    <meta name="geo.placename" content="Salem, Tamil Nadu" />
+    <link rel="canonical" href="https://namba-oru-bus.vercel.app/" />
+
+    <!-- Icons & PWA Manifest -->
     <link rel="icon" type="image/svg+xml" href="/logo.svg" />
-    <link rel="apple-touch-icon" href="/logo.svg" />
+    <link rel="icon" type="image/png" sizes="512x512" href="/logo-512.png" />
+    <link rel="apple-touch-icon" href="/logo-512.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
-    <meta property="og:title" content="Namba Oru Bus — Salem Bus Timings" />
-    <meta property="og:description" content="Estimated public bus timings across Salem district with next bus first and Tamil/English support." />
-    <meta property="og:image" content="/logo.svg" />
-    <title>Namba Oru Bus — Salem Bus Timings</title>
+
+    <!-- Open Graph (WhatsApp, Facebook, LinkedIn, Telegram) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Namba Oru Bus" />
+    <meta property="og:url" content="https://namba-oru-bus.vercel.app/" />
+    <meta property="og:title" content="Namba Oru Bus — Salem Bus Timings | நம்ம ஊரு பஸ்" />
+    <meta
+      property="og:description"
+      content="Find estimated public bus timings across Salem district, Tamil Nadu — next bus first in IST, stop-by-stop timelines, English &amp; Tamil."
+    />
+    <meta property="og:image" content="https://namba-oru-bus.vercel.app/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Namba Oru Bus — Salem, Tamil Nadu public bus timings app" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:locale:alternate" content="ta_IN" />
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Namba Oru Bus — Salem Bus Timings | நம்ம ஊரு பஸ்" />
+    <meta
+      name="twitter:description"
+      content="Estimated public bus timings across Salem district — next bus first in IST, Tamil &amp; English."
+    />
+    <meta name="twitter:image" content="https://namba-oru-bus.vercel.app/og-image.png" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Structured Data (JSON-LD) for Search Engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Namba Oru Bus",
+            "alternateName": "நம்ம ஊரு பஸ்",
+            "url": "https://namba-oru-bus.vercel.app/",
+            "inLanguage": ["en-IN", "ta-IN"]
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Namba Oru Bus — Salem Bus Timings",
+            "alternateName": "நம்ம ஊரு பஸ்",
+            "url": "https://namba-oru-bus.vercel.app/",
+            "applicationCategory": "TravelApplication",
+            "operatingSystem": "Any",
+            "inLanguage": ["en-IN", "ta-IN"],
+            "description": "Mobile-friendly web app helping commuters in Salem, Tamil Nadu find estimated public bus timings with directional From-to-To search, stop-by-stop timelines, and English/Tamil support.",
+            "areaServed": {
+              "@type": "AdministrativeArea",
+              "name": "Salem, Tamil Nadu, India"
+            },
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            },
+            "image": "https://namba-oru-bus.vercel.app/og-image.png"
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Are the bus timings on Namba Oru Bus live or estimated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "All bus timings shown on Namba Oru Bus are estimated times displayed in 12-hour India Standard Time (IST) and updated directly by admins in a shared database."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Namba Oru Bus available in Tamil?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Tap the EN / தமிழ் button in the top header to switch the entire interface between English and Tamil."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I search between any two village stops along a route?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Select your boarding stop and destination stop to see matching buses travelling in that direction, with the next upcoming bus shown first."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#f4f5f0] text-slate-900 antialiased">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <noscript>
+      <div style="padding:24px;font-family:system-ui,sans-serif;max-width:640px;margin:0 auto;">
+        <h1>Namba Oru Bus — Salem Bus Timings (நம்ம ஊரு பஸ்)</h1>
+        <p>Please enable JavaScript to search estimated public bus timings across Salem, Tamil Nadu (including Salem, Attur, Thalaivasal, Govindampalayam, Aragalur, and Sitheri).</p>
+      </div>
+    </noscript>
   </body>
 </html>

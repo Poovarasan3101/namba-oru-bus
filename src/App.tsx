@@ -77,11 +77,34 @@ export function App() {
     return unsubscribe;
   }, [loadData]);
 
-  // Update document title when language changes
+  // Keep document SEO metadata aligned with active language & view
   useEffect(() => {
-    document.title = lang === 'ta' ? 'நம்ம ஊரு பஸ் — சேலம் பேருந்து நேரங்கள்' : 'Namba Oru Bus — Salem Bus Timings';
-    document.documentElement.lang = lang;
-  }, [lang]);
+    const isAdmin = view === 'admin';
+    document.documentElement.lang = lang === 'ta' ? 'ta-IN' : 'en-IN';
+    if (isAdmin) {
+      document.title = lang === 'ta' ? 'நிர்வாகம் — நம்ம ஊரு பஸ்' : 'Admin Console — Namba Oru Bus';
+    } else {
+      document.title =
+        lang === 'ta'
+          ? 'நம்ம ஊரு பஸ் — சேலம் பேருந்து நேரங்கள் | Namba Oru Bus'
+          : 'Namba Oru Bus — Salem Bus Timings | நம்ம ஊரு பஸ்';
+    }
+
+    const robotsMeta = document.querySelector('meta[name="robots"]');
+    if (robotsMeta) {
+      robotsMeta.setAttribute('content', isAdmin ? 'noindex, nofollow' : 'index, follow');
+    }
+
+    const descMeta = document.querySelector('meta[name="description"]');
+    if (descMeta && !isAdmin) {
+      descMeta.setAttribute(
+        'content',
+        lang === 'ta'
+          ? 'சேலம் மாவட்ட பொதுப் பேருந்து நேரங்கள் (ஆத்தூர், தலைவாசல், கோவிந்தம்பாளையம், ஆறகளூர், சித்தேரி). அடுத்த பேருந்து முதலில், 12 மணி நேரத் தோராய இந்திய நேரம்.'
+          : 'Find estimated public bus timings in Salem, Tamil Nadu (Attur, Thalaivasal, Govindampalayam, Aragalur, Sitheri & TNSTC/private routes). Next bus first in 12-hour IST with Tamil & English support.'
+      );
+    }
+  }, [lang, view]);
 
   return (
     <div className={`min-h-screen bg-[#f4f5f0] text-slate-900 flex flex-col ${lang === 'ta' ? 'tamil-text' : ''}`}>

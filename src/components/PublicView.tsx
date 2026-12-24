@@ -93,9 +93,14 @@ export function PublicView({
       {/* Search Card */}
       <section className="rounded-3xl border border-slate-200/80 bg-white p-4 shadow-sm sm:p-5">
         <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-1.5 text-xs font-semibold text-transit-700">
-            <Search className="h-3.5 w-3.5" />
-            <span>{t.directionOnlyNote}</span>
+          <div>
+            <h1 className="text-sm font-extrabold tracking-tight text-transit-900 sm:text-base">
+              {t.appName} — {t.tagline}
+            </h1>
+            <div className="mt-0.5 flex items-center gap-1.5 text-xs font-medium text-transit-700">
+              <Search className="h-3.5 w-3.5" />
+              <span>{t.directionOnlyNote}</span>
+            </div>
           </div>
           {isConfigured && (
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 px-2.5 py-0.5 text-[11px] font-semibold text-transit-700">
